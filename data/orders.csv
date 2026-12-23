@@ -1,0 +1,12 @@
+
+order_id,customer,restaurant,city,order_value,delivery_time,rating,status
+101,Rahul,Paradise,Hyderabad,450,35,4.5,Delivered
+102,Priya,Mehfil,Hyderabad,650,45,4.0,Delivered
+103,Arjun,Dominos,Hyderabad,350,30,4.2,Delivered
+104,Sneha,Subway,Hyderabad,280,25,3.8,Delivered
+105,Kiran,Bawarchi,Hyderabad,750,55,4.8,Delivered
+106,Ananya,Mehfil,Hyderabad,500,40,4.3,Delivered
+107,Varun,Paradise,Hyderabad,600,50,4.1,Delivered
+108,Divya,Dominos,Hyderabad,400,32,4.6,Delivered
+109,Ravi,Subway,Hyderabad,320,28,3.9,Delivered
+110,Meera,Bawarchi,Hyderabad,800,60,4.9,Delivered
